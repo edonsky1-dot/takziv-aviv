@@ -1,0 +1,13 @@
+{
+  "name": "takziv-aviv",
+  "version": "1.0.0",
+  "description": "Takziv Aviv - personal budget app (Lecture 13)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.22.0"
+  }
+}
